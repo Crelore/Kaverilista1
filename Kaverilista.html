@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+ol.n {list-style-type: decimal;}
+</style>
+</head>
+<body>
+<h1>Kaverilista</h1>
+
+
+<form action="/action_page.php">
+  <input type="button" onclick="List()" value="Kavereita"><br>
+
+  <p><ol id="demo"></ol></p>
+</form> 
+
+<script>
+const kaverit = [];
+
+function List() {
+  const message = document.getElementById("demo");
+  list = "";
+  for (var i = 0; i < 10; i++) {
+    kaverit[i] = prompt("Anna nimi");
+    list += "<li>" + kaverit[i];
+  }
+  message.innerHTML = list
+}
+
+</script>
+</body>
+</html> 
